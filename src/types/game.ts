@@ -37,6 +37,45 @@ export type CompetitorActionType =
   | 'brand-promotion'
   | 'franchise-recruit'
 
+// ── 캐릭터 시스템 ─────────────────────────────────────────────
+
+/**
+ * 이벤트에 등장하는 캐릭터 ID
+ * 에셋 파일명과 1:1 매핑됨 → /src/assets/characters/{id}.png
+ */
+export type CharacterId =
+  | 'player'        // 플레이어(사장) — 기본 화자
+  | 'hwang'         // 황회장 — 보스/최종 결전
+  | 'staff'         // 알바생 — 직원 관련 이벤트
+  | 'influencer'    // 지역 인플루언서 — SNS/유튜버 이벤트
+  | 'regular'       // 단골손님 — 단골 관련 이벤트
+  | 'inspector'     // 위생 점검관 — 위생 점검 이벤트
+  | 'rival'         // 경쟁사 사장 — 경쟁/가격전쟁 이벤트
+  | 'tax-officer'   // 세무서 직원 — 세금 이벤트
+  | 'hwang-staff'   // 황회장 그룹 직원 — 스카우트 이벤트
+
+/** 캐릭터 감정 상태 — 이미지 variant 결정에 사용 */
+export type CharacterEmotion =
+  | 'normal'    // 기본
+  | 'happy'     // 긍정/환영
+  | 'angry'     // 위협/압박
+  | 'sad'       // 안타까움
+  | 'surprised' // 놀람
+  | 'confident' // 자신감/도발
+
+/** 이벤트 화면에 등장하는 캐릭터 정보 */
+export interface EventCharacter {
+  id: CharacterId
+  /** 말풍선에 표시되는 이름 */
+  name: string
+  /** 기본 감정 (선택지 선택 전) */
+  emotion: CharacterEmotion
+  /** 말풍선 대사 — description 대신 캐릭터 입으로 직접 말함 */
+  dialogue: string
+}
+
+// ── 기존 타입 ─────────────────────────────────────────────────
+
 export interface CompetitorBrand {
   id: string
   name: string
@@ -93,6 +132,8 @@ export interface GameEvent {
   minReputation?: number
   isHwangGroup?: boolean
   isBossFinalBattle?: boolean
+  /** 이벤트 등장 캐릭터 — 없으면 캐릭터 없이 기존 카드 UI로 표시 */
+  character?: EventCharacter
   choices: EventChoice[]
 }
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <rect width="100" height="100" rx="20" fill="#0d0620"/>
+  <!-- 몸 -->
+    <rect x="18" y="64" width="64" height="36" rx="10" fill="#1a0d33"/>
+    <!-- 양복 라펠 -->
+    <path d="M50 66 L38 64 L50 78 L62 64 Z" fill="#0d0620"/>
+    <!-- 목 -->
+    <rect x="38" y="55" width="24" height="14" rx="4" fill="#e8c49a"/>
+    <!-- 머리 -->
+    <ellipse cx="50" cy="44" rx="26" ry="24" fill="#e8c49a"/>
+    <!-- 머리카락 (깔끔) -->
+    <ellipse cx="50" cy="22" rx="26" ry="10" fill="#1a1a1a"/>
+    <rect x="24" y="20" width="52" height="8" fill="#1a1a1a"/>
+    <!-- 눈 -->
+    <path d="M30 46 Q36 36 42 46" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M58 46 Q64 36 70 46" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- 입 -->
+    <path d="M40 57 Q52 67 64 55" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- 황회장 그룹 배지 -->
+    <circle cx="28" cy="70" r="8" fill="#ffd93d"/>
+    <text x="28" y="74" text-anchor="middle" font-size="8" fill="#1a0d33">황</text>
+</svg>

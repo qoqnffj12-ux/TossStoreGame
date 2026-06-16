@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <rect width="100" height="100" rx="20" fill="#252542"/>
+  <!-- 몸 -->
+    <rect x="20" y="64" width="60" height="36" rx="10" fill="#6bcb77"/>
+    <!-- 목 -->
+    <rect x="38" y="55" width="24" height="14" rx="4" fill="#fad4a6"/>
+    <!-- 머리 -->
+    <ellipse cx="50" cy="44" rx="26" ry="24" fill="#fad4a6"/>
+    <!-- 머리카락 -->
+    <ellipse cx="50" cy="24" rx="26" ry="12" fill="#6b4c3b"/>
+    <rect x="24" y="22" width="52" height="8" fill="#6b4c3b"/>
+    <!-- 눈 -->
+    <path d="M30 44 Q36 34 42 44" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M58 44 Q64 34 70 44" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- 입 -->
+    <path d="M36 55 Q50 71 64 55" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- 쇼핑백 -->
+    <rect x="60" y="66" width="20" height="22" rx="3" fill="#ffd93d"/>
+    <path d="M64 66 Q64 58 74 58 Q84 58 84 66" stroke="#e6c235" stroke-width="2" fill="none"/>
+</svg>
