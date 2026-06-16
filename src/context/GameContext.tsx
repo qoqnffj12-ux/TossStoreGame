@@ -245,6 +245,10 @@ function gameReducer(state: GameState, action: GameAction): GameState {
       }
     }
 
+    case 'REWARD_AD_BONUS': {
+      // 광고 시청 보상: 스트레스 -10 (최솟값 0)
+      return { ...state, stress: Math.max(0, state.stress - 10) }
+    }
     case 'RESTART':
       return createInitialState()
 

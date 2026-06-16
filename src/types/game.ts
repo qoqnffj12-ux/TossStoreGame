@@ -186,3 +186,4 @@ export type GameAction =
   | { type: 'RESOLVE_EVENT'; choiceId: string }
   | { type: 'CONTINUE_FROM_RESULT' }
   | { type: 'RESTART' }
+  | { type: 'REWARD_AD_BONUS' }
