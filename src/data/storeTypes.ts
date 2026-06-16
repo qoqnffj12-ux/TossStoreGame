@@ -1,0 +1,58 @@
+import type { StoreType } from '../types/game'
+
+export const storeTypes: StoreType[] = [
+  {
+    id: 'cafe',
+    name: '카페',
+    emoji: '☕',
+    description: '아메리카노 한 잔으로 동네 사랑방을 만들어보세요.',
+    baseRevenue: 350,
+    baseCustomers: 20,
+    difficulty: '쉬움',
+  },
+  {
+    id: 'bunsik',
+    name: '분식집',
+    emoji: '🍢',
+    description: '떡볶이·순대로 점심 장사를 공략하세요.',
+    baseRevenue: 300,
+    baseCustomers: 25,
+    difficulty: '쉬움',
+  },
+  {
+    id: 'chicken',
+    name: '치킨집',
+    emoji: '🍗',
+    description: '저녁·배달 수요가 폭발하는 치킨 가게.',
+    baseRevenue: 450,
+    baseCustomers: 18,
+    difficulty: '보통',
+  },
+  {
+    id: 'gogi',
+    name: '고깃집',
+    emoji: '🥩',
+    description: '회식·모임을 잡으면 하루에 대박 납니다.',
+    baseRevenue: 500,
+    baseCustomers: 15,
+    difficulty: '어려움',
+  },
+  {
+    id: 'bar',
+    name: '술집',
+    emoji: '🍺',
+    description: '밤 장사 특화, 주말 매출이 평일의 3배.',
+    baseRevenue: 400,
+    baseCustomers: 16,
+    difficulty: '보통',
+  },
+  {
+    id: 'bakery',
+    name: '베이커리',
+    emoji: '🥐',
+    description: '아침 빵 수요로 일찍 문을 열면 유리해요.',
+    baseRevenue: 320,
+    baseCustomers: 22,
+    difficulty: '보통',
+  },
+]
